@@ -1,0 +1,983 @@
+[
+  {
+    "rank": 1,
+    "hanzi": "王",
+    "pinyin": "Wáng",
+    "pinyin_plain": "Wang",
+    "meaning": "king, royal",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 2,
+    "hanzi": "李",
+    "pinyin": "Lǐ",
+    "pinyin_plain": "Li",
+    "meaning": "plum tree",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": 3,
+    "hanzi": "张",
+    "pinyin": "Zhāng",
+    "pinyin_plain": "Zhang",
+    "meaning": "to open, to spread out",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 4,
+    "hanzi": "刘",
+    "pinyin": "Liú",
+    "pinyin_plain": "Liu",
+    "meaning": "battle-axe (the old form of the character)",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 5,
+    "hanzi": "陈",
+    "pinyin": "Chén",
+    "pinyin_plain": "Chen",
+    "meaning": "to lay out, old",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 6,
+    "hanzi": "杨",
+    "pinyin": "Yáng",
+    "pinyin_plain": "Yang",
+    "meaning": "poplar tree",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": 7,
+    "hanzi": "黄",
+    "pinyin": "Huáng",
+    "pinyin_plain": "Huang",
+    "meaning": "yellow",
+    "rarity": "common",
+    "tags": "color"
+  },
+  {
+    "rank": 8,
+    "hanzi": "赵",
+    "pinyin": "Zhào",
+    "pinyin_plain": "Zhao",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 9,
+    "hanzi": "吴",
+    "pinyin": "Wú",
+    "pinyin_plain": "Wu",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 10,
+    "hanzi": "周",
+    "pinyin": "Zhōu",
+    "pinyin_plain": "Zhou",
+    "meaning": "circle, all around",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 11,
+    "hanzi": "徐",
+    "pinyin": "Xú",
+    "pinyin_plain": "Xu",
+    "meaning": "slow, unhurried",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 12,
+    "hanzi": "孙",
+    "pinyin": "Sūn",
+    "pinyin_plain": "Sun",
+    "meaning": "grandchild",
+    "rarity": "common",
+    "tags": "family"
+  },
+  {
+    "rank": 13,
+    "hanzi": "马",
+    "pinyin": "Mǎ",
+    "pinyin_plain": "Ma",
+    "meaning": "horse",
+    "rarity": "common",
+    "tags": "animal"
+  },
+  {
+    "rank": 14,
+    "hanzi": "朱",
+    "pinyin": "Zhū",
+    "pinyin_plain": "Zhu",
+    "meaning": "vermilion red",
+    "rarity": "common",
+    "tags": "color"
+  },
+  {
+    "rank": 15,
+    "hanzi": "胡",
+    "pinyin": "Hú",
+    "pinyin_plain": "Hu",
+    "meaning": "beard, wild",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 16,
+    "hanzi": "郭",
+    "pinyin": "Guō",
+    "pinyin_plain": "Guo",
+    "meaning": "outer city wall",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 17,
+    "hanzi": "何",
+    "pinyin": "Hé",
+    "pinyin_plain": "He",
+    "meaning": "to carry, what",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": 18,
+    "hanzi": "高",
+    "pinyin": "Gāo",
+    "pinyin_plain": "Gao",
+    "meaning": "tall, high",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": 19,
+    "hanzi": "林",
+    "pinyin": "Lín",
+    "pinyin_plain": "Lin",
+    "meaning": "forest",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": 20,
+    "hanzi": "罗",
+    "pinyin": "Luó",
+    "pinyin_plain": "Luo",
+    "meaning": "net, to spread out",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "梁",
+    "pinyin": "Liáng",
+    "pinyin_plain": "Liang",
+    "meaning": "beam of a house, bridge",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "宋",
+    "pinyin": "Sòng",
+    "pinyin_plain": "Song",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "郑",
+    "pinyin": "Zhèng",
+    "pinyin_plain": "Zheng",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "谢",
+    "pinyin": "Xiè",
+    "pinyin_plain": "Xie",
+    "meaning": "to thank",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "韩",
+    "pinyin": "Hán",
+    "pinyin_plain": "Han",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "唐",
+    "pinyin": "Táng",
+    "pinyin_plain": "Tang",
+    "meaning": "an ancient dynasty name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "于",
+    "pinyin": "Yú",
+    "pinyin_plain": "Yu",
+    "meaning": "at, in",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "董",
+    "pinyin": "Dǒng",
+    "pinyin_plain": "Dong",
+    "meaning": "to supervise",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "萧",
+    "pinyin": "Xiāo",
+    "pinyin_plain": "Xiao",
+    "meaning": "mugwort, desolate",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "程",
+    "pinyin": "Chéng",
+    "pinyin_plain": "Cheng",
+    "meaning": "rule, measured distance",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "曹",
+    "pinyin": "Cáo",
+    "pinyin_plain": "Cao",
+    "meaning": "a group of officials",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "袁",
+    "pinyin": "Yuán",
+    "pinyin_plain": "Yuan",
+    "meaning": "long robe",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "邓",
+    "pinyin": "Dèng",
+    "pinyin_plain": "Deng",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "许",
+    "pinyin": "Xǔ",
+    "pinyin_plain": "Xu",
+    "meaning": "to allow, to promise",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "傅",
+    "pinyin": "Fù",
+    "pinyin_plain": "Fu",
+    "meaning": "teacher, to instruct",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "沈",
+    "pinyin": "Shěn",
+    "pinyin_plain": "Shen",
+    "meaning": "deep water, to sink",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "曾",
+    "pinyin": "Zēng",
+    "pinyin_plain": "Zeng",
+    "meaning": "once, already",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "彭",
+    "pinyin": "Péng",
+    "pinyin_plain": "Peng",
+    "meaning": "sound of a drum",
+    "rarity": "common",
+    "tags": "sound"
+  },
+  {
+    "rank": "",
+    "hanzi": "吕",
+    "pinyin": "Lǚ",
+    "pinyin_plain": "Lu",
+    "meaning": "spine, a musical note",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "苏",
+    "pinyin": "Sū",
+    "pinyin_plain": "Su",
+    "meaning": "to revive, to come back to life",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "卢",
+    "pinyin": "Lú",
+    "pinyin_plain": "Lu",
+    "meaning": "a vessel for rice",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "蒋",
+    "pinyin": "Jiǎng",
+    "pinyin_plain": "Jiang",
+    "meaning": "a kind of reed",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "蔡",
+    "pinyin": "Cài",
+    "pinyin_plain": "Cai",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "贾",
+    "pinyin": "Jiǎ",
+    "pinyin_plain": "Jia",
+    "meaning": "merchant",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "丁",
+    "pinyin": "Dīng",
+    "pinyin_plain": "Ding",
+    "meaning": "fourth heavenly stem, an adult",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "魏",
+    "pinyin": "Wèi",
+    "pinyin_plain": "Wei",
+    "meaning": "tall, an ancient state",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "薛",
+    "pinyin": "Xuē",
+    "pinyin_plain": "Xue",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "叶",
+    "pinyin": "Yè",
+    "pinyin_plain": "Ye",
+    "meaning": "leaf",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "阎",
+    "pinyin": "Yán",
+    "pinyin_plain": "Yan",
+    "meaning": "gate of a village",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "余",
+    "pinyin": "Yú",
+    "pinyin_plain": "Yu",
+    "meaning": "surplus, remaining",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "潘",
+    "pinyin": "Pān",
+    "pinyin_plain": "Pan",
+    "meaning": "water flowing over rice fields",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "杜",
+    "pinyin": "Dù",
+    "pinyin_plain": "Du",
+    "meaning": "pear tree, to stop",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "戴",
+    "pinyin": "Dài",
+    "pinyin_plain": "Dai",
+    "meaning": "to wear, to bear",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "夏",
+    "pinyin": "Xià",
+    "pinyin_plain": "Xia",
+    "meaning": "summer, a dynasty",
+    "rarity": "common",
+    "tags": "season"
+  },
+  {
+    "rank": "",
+    "hanzi": "钟",
+    "pinyin": "Zhōng",
+    "pinyin_plain": "Zhong",
+    "meaning": "bell, to gather",
+    "rarity": "common",
+    "tags": "sound"
+  },
+  {
+    "rank": "",
+    "hanzi": "汪",
+    "pinyin": "Wāng",
+    "pinyin_plain": "Wang",
+    "meaning": "deep and wide water",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "田",
+    "pinyin": "Tián",
+    "pinyin_plain": "Tian",
+    "meaning": "field",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "任",
+    "pinyin": "Rèn",
+    "pinyin_plain": "Ren",
+    "meaning": "to bear, an office",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "姜",
+    "pinyin": "Jiāng",
+    "pinyin_plain": "Jiang",
+    "meaning": "ginger",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "范",
+    "pinyin": "Fàn",
+    "pinyin_plain": "Fan",
+    "meaning": "model, pattern",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "方",
+    "pinyin": "Fāng",
+    "pinyin_plain": "Fang",
+    "meaning": "square, direction",
+    "rarity": "common",
+    "tags": "shape"
+  },
+  {
+    "rank": "",
+    "hanzi": "石",
+    "pinyin": "Shí",
+    "pinyin_plain": "Shi",
+    "meaning": "stone",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "姚",
+    "pinyin": "Yáo",
+    "pinyin_plain": "Yao",
+    "meaning": "an ancient clan name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "谭",
+    "pinyin": "Tán",
+    "pinyin_plain": "Tan",
+    "meaning": "deep, to talk",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "廖",
+    "pinyin": "Liào",
+    "pinyin_plain": "Liao",
+    "meaning": "empty, sparse",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "邹",
+    "pinyin": "Zōu",
+    "pinyin_plain": "Zou",
+    "meaning": "an ancient state name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "熊",
+    "pinyin": "Xióng",
+    "pinyin_plain": "Xiong",
+    "meaning": "bear",
+    "rarity": "common",
+    "tags": "animal"
+  },
+  {
+    "rank": "",
+    "hanzi": "金",
+    "pinyin": "Jīn",
+    "pinyin_plain": "Jin",
+    "meaning": "gold, metal",
+    "rarity": "common",
+    "tags": "element"
+  },
+  {
+    "rank": "",
+    "hanzi": "陆",
+    "pinyin": "Lù",
+    "pinyin_plain": "Lu",
+    "meaning": "land, dry ground",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "郝",
+    "pinyin": "Hǎo",
+    "pinyin_plain": "Hao",
+    "meaning": "an ancient place name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "孔",
+    "pinyin": "Kǒng",
+    "pinyin_plain": "Kong",
+    "meaning": "hole, opening",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "白",
+    "pinyin": "Bái",
+    "pinyin_plain": "Bai",
+    "meaning": "white, clear",
+    "rarity": "common",
+    "tags": "color"
+  },
+  {
+    "rank": "",
+    "hanzi": "崔",
+    "pinyin": "Cuī",
+    "pinyin_plain": "Cui",
+    "meaning": "tall and steep",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "康",
+    "pinyin": "Kāng",
+    "pinyin_plain": "Kang",
+    "meaning": "health, peace",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "毛",
+    "pinyin": "Máo",
+    "pinyin_plain": "Mao",
+    "meaning": "hair, feather",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "邱",
+    "pinyin": "Qiū",
+    "pinyin_plain": "Qiu",
+    "meaning": "mound, hill",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "秦",
+    "pinyin": "Qín",
+    "pinyin_plain": "Qin",
+    "meaning": "an ancient dynasty name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "江",
+    "pinyin": "Jiāng",
+    "pinyin_plain": "Jiang",
+    "meaning": "great river",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "史",
+    "pinyin": "Shǐ",
+    "pinyin_plain": "Shi",
+    "meaning": "history, record keeper",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "顾",
+    "pinyin": "Gù",
+    "pinyin_plain": "Gu",
+    "meaning": "to look after, to turn back",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "侯",
+    "pinyin": "Hóu",
+    "pinyin_plain": "Hou",
+    "meaning": "marquis, archer",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "邵",
+    "pinyin": "Shào",
+    "pinyin_plain": "Shao",
+    "meaning": "an ancient place name",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "孟",
+    "pinyin": "Mèng",
+    "pinyin_plain": "Meng",
+    "meaning": "eldest of the siblings",
+    "rarity": "common",
+    "tags": "family"
+  },
+  {
+    "rank": "",
+    "hanzi": "龙",
+    "pinyin": "Lóng",
+    "pinyin_plain": "Long",
+    "meaning": "dragon",
+    "rarity": "common",
+    "tags": "myth"
+  },
+  {
+    "rank": "",
+    "hanzi": "万",
+    "pinyin": "Wàn",
+    "pinyin_plain": "Wan",
+    "meaning": "ten thousand",
+    "rarity": "common",
+    "tags": "number"
+  },
+  {
+    "rank": "",
+    "hanzi": "段",
+    "pinyin": "Duàn",
+    "pinyin_plain": "Duan",
+    "meaning": "a segment, a section",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "雷",
+    "pinyin": "Léi",
+    "pinyin_plain": "Lei",
+    "meaning": "thunder",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "钱",
+    "pinyin": "Qián",
+    "pinyin_plain": "Qian",
+    "meaning": "coin, money",
+    "rarity": "common",
+    "tags": "object"
+  },
+  {
+    "rank": "",
+    "hanzi": "汤",
+    "pinyin": "Tāng",
+    "pinyin_plain": "Tang",
+    "meaning": "hot water, soup",
+    "rarity": "common",
+    "tags": "nature"
+  },
+  {
+    "rank": "",
+    "hanzi": "尹",
+    "pinyin": "Yǐn",
+    "pinyin_plain": "Yin",
+    "meaning": "to govern",
+    "rarity": "common",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "黎",
+    "pinyin": "Lí",
+    "pinyin_plain": "Li",
+    "meaning": "black, a multitude",
+    "rarity": "common",
+    "tags": "color"
+  },
+  {
+    "rank": "",
+    "hanzi": "易",
+    "pinyin": "Yì",
+    "pinyin_plain": "Yi",
+    "meaning": "easy, to change",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "常",
+    "pinyin": "Cháng",
+    "pinyin_plain": "Chang",
+    "meaning": "constant, always",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "武",
+    "pinyin": "Wǔ",
+    "pinyin_plain": "Wu",
+    "meaning": "martial, military",
+    "rarity": "common",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "乔",
+    "pinyin": "Qiáo",
+    "pinyin_plain": "Qiao",
+    "meaning": "tall, to bridge over",
+    "rarity": "rare",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "贺",
+    "pinyin": "Hè",
+    "pinyin_plain": "He",
+    "meaning": "to congratulate",
+    "rarity": "rare",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "赖",
+    "pinyin": "Lài",
+    "pinyin_plain": "Lai",
+    "meaning": "to rely on",
+    "rarity": "rare",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "龚",
+    "pinyin": "Gōng",
+    "pinyin_plain": "Gong",
+    "meaning": "to respect, to supply",
+    "rarity": "rare",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "文",
+    "pinyin": "Wén",
+    "pinyin_plain": "Wen",
+    "meaning": "literary, pattern",
+    "rarity": "rare",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "司",
+    "pinyin": "Sī",
+    "pinyin_plain": "Si",
+    "meaning": "to manage, an office",
+    "rarity": "rare",
+    "tags": "classic"
+  },
+  {
+    "rank": "",
+    "hanzi": "尚",
+    "pinyin": "Shàng",
+    "pinyin_plain": "Shang",
+    "meaning": "to esteem, still",
+    "rarity": "rare",
+    "tags": "virtue"
+  },
+  {
+    "rank": "",
+    "hanzi": "欧阳",
+    "pinyin": "Ōuyáng",
+    "pinyin_plain": "Ouyang",
+    "meaning": "double surname: south of the hills",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "司马",
+    "pinyin": "Sīmǎ",
+    "pinyin_plain": "Sima",
+    "meaning": "double surname: master of the horses",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "上官",
+    "pinyin": "Shàngguān",
+    "pinyin_plain": "Shangguan",
+    "meaning": "double surname: high official",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "诸葛",
+    "pinyin": "Zhūgě",
+    "pinyin_plain": "Zhuge",
+    "meaning": "double surname: from a place name",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "皇甫",
+    "pinyin": "Huángfǔ",
+    "pinyin_plain": "Huangfu",
+    "meaning": "double surname: royal elder",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "东方",
+    "pinyin": "Dōngfāng",
+    "pinyin_plain": "Dongfang",
+    "meaning": "double surname: the east",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "慕容",
+    "pinyin": "Mùróng",
+    "pinyin_plain": "Murong",
+    "meaning": "double surname: a clan name",
+    "rarity": "rare",
+    "tags": "double"
+  },
+  {
+    "rank": "",
+    "hanzi": "尉迟",
+    "pinyin": "Yùchí",
+    "pinyin_plain": "Yuchi",
+    "meaning": "double surname: a prohibitor of latecomers",
+    "rarity": "rare",
+    "tags": "double"
+  }
+]

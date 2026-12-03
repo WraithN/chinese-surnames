@@ -1,0 +1,19 @@
+Chinese surname data (surnames.csv, surnames.json)
+==================================================
+
+Licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0).
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share, remix and build on this data, including commercially,
+as long as you give appropriate credit. A credit line like this is enough:
+
+    Surname data from Namefolk — https://namefolk.app/chinese-last-names/
+
+The README and any prose in this repository may be reused under the same terms.
+
+Note on what is being licensed: this repository is a *compilation* — the
+selection, the readings, the frequency ranks and the glosses. The individual
+Chinese characters and their dictionary meanings are not owned by anyone, and
+this licence extends only to what the compilation adds.

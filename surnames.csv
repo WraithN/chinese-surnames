@@ -1,0 +1,110 @@
+rank,hanzi,pinyin,pinyin_plain,meaning,rarity,tags
+1,王,Wáng,Wang,"king, royal",common,classic
+2,李,Lǐ,Li,plum tree,common,nature
+3,张,Zhāng,Zhang,"to open, to spread out",common,classic
+4,刘,Liú,Liu,battle-axe (the old form of the character),common,classic
+5,陈,Chén,Chen,"to lay out, old",common,classic
+6,杨,Yáng,Yang,poplar tree,common,nature
+7,黄,Huáng,Huang,yellow,common,color
+8,赵,Zhào,Zhao,an ancient state name,common,classic
+9,吴,Wú,Wu,an ancient state name,common,classic
+10,周,Zhōu,Zhou,"circle, all around",common,classic
+11,徐,Xú,Xu,"slow, unhurried",common,classic
+12,孙,Sūn,Sun,grandchild,common,family
+13,马,Mǎ,Ma,horse,common,animal
+14,朱,Zhū,Zhu,vermilion red,common,color
+15,胡,Hú,Hu,"beard, wild",common,classic
+16,郭,Guō,Guo,outer city wall,common,classic
+17,何,Hé,He,"to carry, what",common,classic
+18,高,Gāo,Gao,"tall, high",common,virtue
+19,林,Lín,Lin,forest,common,nature
+20,罗,Luó,Luo,"net, to spread out",common,classic
+,梁,Liáng,Liang,"beam of a house, bridge",common,classic
+,宋,Sòng,Song,an ancient state name,common,classic
+,郑,Zhèng,Zheng,an ancient state name,common,classic
+,谢,Xiè,Xie,to thank,common,virtue
+,韩,Hán,Han,an ancient state name,common,classic
+,唐,Táng,Tang,an ancient dynasty name,common,classic
+,于,Yú,Yu,"at, in",common,classic
+,董,Dǒng,Dong,to supervise,common,classic
+,萧,Xiāo,Xiao,"mugwort, desolate",common,nature
+,程,Chéng,Cheng,"rule, measured distance",common,virtue
+,曹,Cáo,Cao,a group of officials,common,classic
+,袁,Yuán,Yuan,long robe,common,classic
+,邓,Dèng,Deng,an ancient state name,common,classic
+,许,Xǔ,Xu,"to allow, to promise",common,virtue
+,傅,Fù,Fu,"teacher, to instruct",common,classic
+,沈,Shěn,Shen,"deep water, to sink",common,nature
+,曾,Zēng,Zeng,"once, already",common,classic
+,彭,Péng,Peng,sound of a drum,common,sound
+,吕,Lǚ,Lu,"spine, a musical note",common,classic
+,苏,Sū,Su,"to revive, to come back to life",common,virtue
+,卢,Lú,Lu,a vessel for rice,common,classic
+,蒋,Jiǎng,Jiang,a kind of reed,common,nature
+,蔡,Cài,Cai,an ancient state name,common,classic
+,贾,Jiǎ,Jia,merchant,common,classic
+,丁,Dīng,Ding,"fourth heavenly stem, an adult",common,classic
+,魏,Wèi,Wei,"tall, an ancient state",common,classic
+,薛,Xuē,Xue,an ancient state name,common,classic
+,叶,Yè,Ye,leaf,common,nature
+,阎,Yán,Yan,gate of a village,common,classic
+,余,Yú,Yu,"surplus, remaining",common,classic
+,潘,Pān,Pan,water flowing over rice fields,common,nature
+,杜,Dù,Du,"pear tree, to stop",common,nature
+,戴,Dài,Dai,"to wear, to bear",common,classic
+,夏,Xià,Xia,"summer, a dynasty",common,season
+,钟,Zhōng,Zhong,"bell, to gather",common,sound
+,汪,Wāng,Wang,deep and wide water,common,nature
+,田,Tián,Tian,field,common,nature
+,任,Rèn,Ren,"to bear, an office",common,classic
+,姜,Jiāng,Jiang,ginger,common,nature
+,范,Fàn,Fan,"model, pattern",common,virtue
+,方,Fāng,Fang,"square, direction",common,shape
+,石,Shí,Shi,stone,common,nature
+,姚,Yáo,Yao,an ancient clan name,common,classic
+,谭,Tán,Tan,"deep, to talk",common,classic
+,廖,Liào,Liao,"empty, sparse",common,classic
+,邹,Zōu,Zou,an ancient state name,common,classic
+,熊,Xióng,Xiong,bear,common,animal
+,金,Jīn,Jin,"gold, metal",common,element
+,陆,Lù,Lu,"land, dry ground",common,nature
+,郝,Hǎo,Hao,an ancient place name,common,classic
+,孔,Kǒng,Kong,"hole, opening",common,classic
+,白,Bái,Bai,"white, clear",common,color
+,崔,Cuī,Cui,tall and steep,common,classic
+,康,Kāng,Kang,"health, peace",common,virtue
+,毛,Máo,Mao,"hair, feather",common,classic
+,邱,Qiū,Qiu,"mound, hill",common,nature
+,秦,Qín,Qin,an ancient dynasty name,common,classic
+,江,Jiāng,Jiang,great river,common,nature
+,史,Shǐ,Shi,"history, record keeper",common,classic
+,顾,Gù,Gu,"to look after, to turn back",common,virtue
+,侯,Hóu,Hou,"marquis, archer",common,classic
+,邵,Shào,Shao,an ancient place name,common,classic
+,孟,Mèng,Meng,eldest of the siblings,common,family
+,龙,Lóng,Long,dragon,common,myth
+,万,Wàn,Wan,ten thousand,common,number
+,段,Duàn,Duan,"a segment, a section",common,classic
+,雷,Léi,Lei,thunder,common,nature
+,钱,Qián,Qian,"coin, money",common,object
+,汤,Tāng,Tang,"hot water, soup",common,nature
+,尹,Yǐn,Yin,to govern,common,classic
+,黎,Lí,Li,"black, a multitude",common,color
+,易,Yì,Yi,"easy, to change",common,virtue
+,常,Cháng,Chang,"constant, always",common,virtue
+,武,Wǔ,Wu,"martial, military",common,virtue
+,乔,Qiáo,Qiao,"tall, to bridge over",rare,classic
+,贺,Hè,He,to congratulate,rare,virtue
+,赖,Lài,Lai,to rely on,rare,classic
+,龚,Gōng,Gong,"to respect, to supply",rare,virtue
+,文,Wén,Wen,"literary, pattern",rare,virtue
+,司,Sī,Si,"to manage, an office",rare,classic
+,尚,Shàng,Shang,"to esteem, still",rare,virtue
+,欧阳,Ōuyáng,Ouyang,double surname: south of the hills,rare,double
+,司马,Sīmǎ,Sima,double surname: master of the horses,rare,double
+,上官,Shàngguān,Shangguan,double surname: high official,rare,double
+,诸葛,Zhūgě,Zhuge,double surname: from a place name,rare,double
+,皇甫,Huángfǔ,Huangfu,double surname: royal elder,rare,double
+,东方,Dōngfāng,Dongfang,double surname: the east,rare,double
+,慕容,Mùróng,Murong,double surname: a clan name,rare,double
+,尉迟,Yùchí,Yuchi,double surname: a prohibitor of latecomers,rare,double
